@@ -1,0 +1,114 @@
+/* -------------------- Fundo Geral -------------------- */
+body {
+  background-color: #0a0a0a;
+  background-image: url("1000310094.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #e50914;
+  font-family: 'Courier New', monospace;
+  margin: 0;
+  padding: 20px;
+  position: relative;
+
+  /* Flexbox para centralizar conteúdo */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Camada transparente por cima */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Transparência */
+  z-index: -1;
+}
+
+/* -------------------- Títulos -------------------- */
+h1, h2 {
+  color: #ff1a1a;
+  text-shadow: 0 0 10px #ff0000;
+  border-bottom: 1px solid #ff0000;
+  padding-bottom: 5px;
+  text-align: center; /* centraliza o texto */
+  margin: 20px 0 10px 0;
+}
+
+/* Efeito glitch */
+@keyframes glitch {
+  0% { text-shadow: 2px 0 red; }
+  50% { text-shadow: -2px 0 #ff0000; }
+  100% { text-shadow: 2px 0 red; }
+}
+
+h1 {
+  animation: glitch 1s infinite;
+}
+
+/* -------------------- Inputs -------------------- */
+input {
+  background-color: #111;
+  border: 1px solid #ff0000;
+  color: #fff;
+  padding: 10px;
+  margin: 5px 0;
+  outline: none;
+  max-width: 400px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+/* -------------------- Botões -------------------- */
+button {
+  background-color: #000;
+  color: #ff0000;
+  border: 1px solid #ff0000;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 5px 0;
+  max-width: 200px;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #ff0000;
+  color: #000;
+  box-shadow: 0 0 10px #ff0000;
+}
+
+/* -------------------- Listas -------------------- */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  width: 100%;
+}
+
+li {
+  background-color: #111;
+  border-left: 3px solid #ff0000;
+  margin: 5px 0;
+  padding: 10px;
+  box-shadow: 0 0 5px #ff0000;
+  color: #fff;
+}
+
+/* -------------------- Estilização Geral -------------------- */
+hr {
+  width: 80%;
+  border: 1px solid #ff0000;
+  margin: 20px 0;
+}

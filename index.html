@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Filmes</title>
+  <link rel="stylesheet" href="t800.css">
+</head>
+<body>
+
+  <h1>Usuários</h1>
+
+  <button onclick="buscarUsuarios()">Listar Usuários</button>
+
+  <ul id="listaUsuarios"></ul>
+
+  <h2>Criar Usuário</h2>
+
+  <input type="text" id="nome" placeholder="Nome">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Senha">
+  <button onclick="criarUsuario()">Criar</button>
+
+  <hr>
+
+  <h1>Reviews</h1>
+
+  <button onclick="buscarReviews()">Listar Reviews</button>
+
+  <ul id="listaReviews"></ul>
+
+  <h2>Criar Review</h2>
+
+  <input type="number" id="rating" placeholder="Nota (1-5)">
+  <input type="text" id="comment" placeholder="Comentário">
+  <input type="number" id="user_id" placeholder="User ID">
+  <input type="number" id="movie_id" placeholder="Movie ID">
+
+  <button onclick="criarReview()">Criar Review</button>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
